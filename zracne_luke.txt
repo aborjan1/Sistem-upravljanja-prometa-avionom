@@ -1,0 +1,6 @@
+ZAG,Zracna Luka Zagreb,Zagreb,Hrvatska
+JFK,John F. Kennedy International,New York,Sjedinjene Američke Države
+LHR,London Heathrow,London,Ujedinjeno Kraljevstvo
+CDG,Charles de Gaulle,Pariz,Francuska
+MUC,Munich Airport,Munchen,Njemačka
+SFO,San Francisco International,San Francisco,Sjedinjene Američke Države

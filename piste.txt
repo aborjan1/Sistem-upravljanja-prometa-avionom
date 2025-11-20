@@ -1,0 +1,6 @@
+A1,3500,slobodna,ZAG
+B2,4000,zauzeta,JFK
+A3,3000,slobodna,LHR
+C1,3500,slobodna,CDG
+A2,4500,zauzeta,ZAG
+B1,4000,slobodna,JFK

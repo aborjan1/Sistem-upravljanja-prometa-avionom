@@ -1,0 +1,6 @@
+123,Ivo Ivic,150,Boeing 737
+124,Ana Kovac,120,Airbus A320
+125,Marko Horvat,200,Boeing 777
+126,Jelena Petrovic,180,Airbus A350
+127,Luka Juric,250,Boeing 787
+128,Martina Blazic,100,Embraer 190

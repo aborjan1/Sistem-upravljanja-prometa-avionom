@@ -1,0 +1,58 @@
+# Project: SistemUpravljanjaPrometaAviona
+# Makefile created by Dev-C++ 5.11
+
+CPP      = g++.exe
+CC       = gcc.exe
+WINDRES  = windres.exe
+OBJ      = Izbornik.o Zaposlenik.o Pilot.o KontrolorLeta.o Putnik.o Avion.o ZracnaLuka.o Pista.o Let.o PlanLeta.o Rezervacija.o
+LINKOBJ  = Izbornik.o Zaposlenik.o Pilot.o KontrolorLeta.o Putnik.o Avion.o ZracnaLuka.o Pista.o Let.o PlanLeta.o Rezervacija.o
+LIBS     = -L"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib" -L"C:/Program Files (x86)/Dev-Cpp/MinGW64/x86_64-w64-mingw32/lib" -static-libgcc
+INCS     = -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include"
+CXXINCS  = -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++"
+BIN      = SistemUpravljanjaPrometaAviona.exe
+CXXFLAGS = $(CXXINCS) 
+CFLAGS   = $(INCS) 
+RM       = rm.exe -f
+
+.PHONY: all all-before all-after clean clean-custom
+
+all: all-before $(BIN) all-after
+
+clean: clean-custom
+	${RM} $(OBJ) $(BIN)
+
+$(BIN): $(OBJ)
+	$(CPP) $(LINKOBJ) -o $(BIN) $(LIBS)
+
+Izbornik.o: Izbornik.cpp
+	$(CPP) -c Izbornik.cpp -o Izbornik.o $(CXXFLAGS)
+
+Zaposlenik.o: Zaposlenik.cpp
+	$(CPP) -c Zaposlenik.cpp -o Zaposlenik.o $(CXXFLAGS)
+
+Pilot.o: Pilot.cpp
+	$(CPP) -c Pilot.cpp -o Pilot.o $(CXXFLAGS)
+
+KontrolorLeta.o: KontrolorLeta.cpp
+	$(CPP) -c KontrolorLeta.cpp -o KontrolorLeta.o $(CXXFLAGS)
+
+Putnik.o: Putnik.cpp
+	$(CPP) -c Putnik.cpp -o Putnik.o $(CXXFLAGS)
+
+Avion.o: Avion.cpp
+	$(CPP) -c Avion.cpp -o Avion.o $(CXXFLAGS)
+
+ZracnaLuka.o: ZracnaLuka.cpp
+	$(CPP) -c ZracnaLuka.cpp -o ZracnaLuka.o $(CXXFLAGS)
+
+Pista.o: Pista.cpp
+	$(CPP) -c Pista.cpp -o Pista.o $(CXXFLAGS)
+
+Let.o: Let.cpp
+	$(CPP) -c Let.cpp -o Let.o $(CXXFLAGS)
+
+PlanLeta.o: PlanLeta.cpp
+	$(CPP) -c PlanLeta.cpp -o PlanLeta.o $(CXXFLAGS)
+
+Rezervacija.o: Rezervacija.cpp
+	$(CPP) -c Rezervacija.cpp -o Rezervacija.o $(CXXFLAGS)
